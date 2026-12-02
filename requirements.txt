@@ -1,0 +1,12 @@
+fastapi>=0.165.0          # REST API фреймворк
+uvicorn[standard]>=0.55.0 # ASGI сервер
+sqlalchemy>=2.1.9         # ORM движок
+sqlmodel>=0.0.50          # SQLAlchemy-совместимый ORM
+asyncpg>=0.32.0           # Async PostgreSQL драйвер
+aiosqlite>=0.22.0         # Async SQLite (для локалки)
+pydantic>=2.14.0          # Валидация данных
+pydantic-settings>=2.16.0 # Настройки из .env
+httpx>=0.29.0             # Асинхронные HTTP-запросы
+python-dotenv>=1.2.0      # Загрузка .env файла
+loguru>=0.8.0             # Красивое логирование
+greenlet>=3.0             # greenlet — требует SQLAlchemy asyncio для async/await
